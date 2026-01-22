@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>School Club Information</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <style>
+        body{
+            background-color: #780214;
+            font-family: sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav{
+            background-color: #1B1B1E;
+            padding: 0;
+            border-bottom: 3px solid #F8F7FF;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        nav a{
+            color: #EDE9EC;
+            text-decoration: none;
+            padding: 20px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        nav a:hover{
+            background-color: #D8973C;
+            color: #1B1B1E;
+        }
+        .container1{
+            background-color: #1B1B1E;
+            padding: 20px;
+            border-radius: 9px;
+            border: medium solid #F8F7FF;
+            color: #EDE9EC;
+            width: 650px;
+            margin: 20px auto;
+        }
+        h1, h2{
+            color: #EDE9EC;
+        }
+        select{
+            width: 1300px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        button{
+              width: 1300px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        #club_info, #output{
+            min-height: 100px;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe6e6 100%);
+            border: 3px solid #930404;
+            border-radius: 15px;
+            margin: 20px auto;
+            padding: 20px;
+            width: 85%;
+            box-sizing: border-box;
+            font-size: 1rem;
+            color: #1a1a1a;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(147, 4, 4, 0.2);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="grades.html">Grades</a>
+    </nav>
+    <center>
+     <div class="container1">
+    <h1>OBMC School Club Information</h1>
+    </div>
+
+    <br>
+        <br>
+    <div class="form-flex"></div>
+    <div class="dropdown">
+    <h2>Choose a School Club</h2>
+    <div class="styled-select">
+        <select id="club_select" name="select">
+            <option value="ict">Select club...</option>
+            <option value="science">Science Club</option>
+            <option value="math">Math Club</option>
+            <option value="ss">Social Studies Club</option>
+            <option value="cocc">Cadet Officer Candidate Course</option>
+            <option value="glee">Glee Club</option>
+            <option value="dance">Dance Club</option>
+        </select>
+    </div>
+    </div>
+        <br>    
+    <button py-click="show_club_information">Show Club Information</button>
+
+        <br><br>
+        <div id="club_info" style="max-width: 1300px; text-align: left;"></div>
+    
+        <!-- Load the PyScript application -->
+        <py-script src="clubs.py"></py-script>
+</body>
+</html>

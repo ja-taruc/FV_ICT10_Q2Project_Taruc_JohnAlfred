@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Main Page</title>
+
+    <!-- PyScript CSS -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+
+    <!-- PyScript JS -->
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <style>
+        body{
+            background-color: #780214;
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        nav{
+            background-color: #1B1B1E;
+            padding: 0;
+            border-bottom: 3px solid #F8F7FF;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        nav a{
+            color: #EDE9EC;
+            text-decoration: none;
+            padding: 20px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        nav a:hover{
+            background-color: #D8973C;
+            color: #1B1B1E;
+        }
+        .container1{
+            background-color: #1B1B1E;
+            padding: 30px;
+            border-radius: 9px;
+            border: medium solid #F8F7FF;
+            color: #EDE9EC;
+            max-width: 850px;
+            margin: 30px auto;
+        }
+        h1{
+            color: #EDE9EC;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        h2{
+            color: #D8973C;
+            font-size: 1.5em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #D8973C;
+            padding-bottom: 10px;
+        }
+        p{
+            color: #EDE9EC;
+            line-height: 1.6;
+            font-size: 1em;
+        }
+        .subtitle{
+            text-align: center;
+            font-size: 1.1em;
+            color: #D8973C;
+            margin-bottom: 15px;
+        }
+        .button-group{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        button{
+            width: auto;
+            padding: 15px 30px;
+            border-radius: 9px;
+            background-color: #D8973C;
+            color: white;
+            border: 1px solid #D8973C;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        button:hover{
+            background-color: #A8201A;
+        }
+        .info-grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .info-box{
+            padding: 15px;
+            background-color: #2a2a2e;
+            border-left: 4px solid #D8973C;
+            border-radius: 4px;
+        }
+        .info-box h3{
+            color: #D8973C;
+            margin-top: 0;
+        }
+        .info-box p{
+            margin: 8px 0;
+            font-size: 0.95em;
+        }
+        ul{
+            color: #EDE9EC;
+            line-height: 1.8;
+        }
+        li{
+            margin-bottom: 8px;
+        }
+        a{
+            color: #D8973C;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="grades.html">Grades</a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container1">
+        <h1>Welcome to Our School Portal</h1>
+        <p class="subtitle">Innovating Education for a Brighter Future</p>
+        <p class="subtitle">Est. 2025</p>
+
+        <h2>About Our School</h2>
+        <p>Our school is dedicated to providing quality education and fostering the development of well-rounded students. We believe in creating an environment where students can excel academically and personally. Through our diverse programs and dedicated faculty, we prepare students for success in their future endeavors.</p>
+
+        <h2>School Facilities & Features</h2>
+        <div class="info-grid">
+            <div class="info-box">
+                <h3>Clubs & Activities</h3>
+                <p>Explore our diverse student clubs including Science Club, Math Club, Glee Club, Dance Club, and more!</p>
+            </div>
+            <div class="info-box">
+                <h3>Grade System</h3>
+                <p>Track your academic performance with our online grade calculator and GWA computation system.</p>
+            </div>
+            <div class="info-box">
+                <h3>Student Support</h3>
+                <p>Our dedicated staff provides academic guidance and personal support for every student.</p>
+            </div>
+            <div class="info-box">
+                <h3>Excellence</h3>
+                <p>We are committed to fostering excellence in all areas of student development.</p>
+            </div>
+        </div>
+
+        <h2>Quick Access</h2>
+        <p><strong><a href="clubs.html">School Clubs →</a></strong><br>
+        Discover and join clubs that match your interests and passions.</p>
+        <p><strong><a href="grades.html">Grade Calculator →</a></strong><br>
+        Calculate your academic performance and General Weighted Average (GWA).</p>
+    </div>
+</body>
+</html>
